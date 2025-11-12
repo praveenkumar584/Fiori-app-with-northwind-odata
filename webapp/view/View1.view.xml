@@ -1,0 +1,45 @@
+<mvc:View controllerName="ztasktablenwodata.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:m="sap.m">
+    <m:Page id="page" title="{i18n>title}">
+    <m:content>
+    <m:Toolbar id="_IDGenToolbar1">
+        <m:Title id="_IDGenTitle" text="Employee List" level="H2" />
+        <m:ToolbarSpacer id="_IDGenToolbarSpacer" />
+        <m:SearchField id="idSearchField" width="20rem" liveChange=".onSearch" placeholder="Search by name or title..." />
+        <m:Button id="_IDGenButton" icon="sap-icon://refresh" text="Refresh" press=".onRefresh" />
+    
+    </m:Toolbar>
+    <m:Table id="_IDGenTable"  items="{/Employees}">
+        <m:columns>
+            <m:Column id="_IDGenColumn1">
+                <m:Text id="_IDGenText" text="Employee ID"/>
+            </m:Column>
+            <m:Column id="_IDGenColumn2">
+                <m:Text id="_IDGenText1" text="Full Name"/>
+            </m:Column>
+            <m:Column id="_IDGenColumn3">
+                <m:Text id="_IDGenText2" text="Title"/>
+            </m:Column>
+            <m:Column id="_IDGenColumn4">
+                <m:Text id="_IDGenText3" text="City"/>
+            </m:Column>
+            <m:Column id="_IDGenColumn5">
+                <m:Text id="_IDGenText4" text="Country"/>
+            </m:Column>
+        </m:columns>
+        <m:items>
+            <m:ColumnListItem id="_IDGenColumnListItem">
+                <m:cells>
+                    <m:Text id="_IDGenText5" text="{EmployeeID}" />
+                    <m:Text id="_IDGenText6" text="{FirstName} {LastName}" />
+                    <m:Text id="_IDGenText7" text="{Title}" />
+                    <m:Text id="_IDGenText8" text="{City}" />
+                    <m:Text id="_IDGenText9" text="{Country}" />
+                </m:cells>
+            </m:ColumnListItem>
+      </m:items>
+    </m:Table>
+    </m:content>
+    </m:Page>
+</mvc:View>
